@@ -33,8 +33,8 @@ private:
 
     GLFWwindow *window;
 
-    const unsigned int width = 800;
-    const unsigned int height = 600;
+    const unsigned int width = 1200;
+    const unsigned int height = 800;
     const char *title = "Application";
 
     bool running = true;

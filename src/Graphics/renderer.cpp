@@ -16,7 +16,7 @@ void Renderer::beginFrame(Camera &camera)
     projection = &(camera.getProjectionMatrix());
 }
 
-void Renderer::draw(Mesh &mesh, Transform &transform, std::vector<Texture> &textures)
+void Renderer::draw(Mesh &mesh, const glm::mat4 &model, std::vector<Texture> &textures)
 {   
     // Bind all textures to their texture slots
     for (Texture &texture : textures) {
@@ -40,7 +40,7 @@ void Renderer::draw(Mesh &mesh, Transform &transform, std::vector<Texture> &text
         {1.0f, 1.0f, 0.0f}      // yellow
     };
 
-    glm::mat4 mvp = transform.getModel();
+    glm::mat4 mvp = model;
     if (view) {
         mvp = (*view) * mvp;
     }

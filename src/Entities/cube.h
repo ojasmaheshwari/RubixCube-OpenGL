@@ -9,9 +9,7 @@ class Scene;
 class Cube : public Entity
 {
 public:
-    Cube(const Scene &scene);
-
-    void draw(Renderer &renderer) override;
+    Cube(const Scene &scene, Entity *parent = nullptr);
 
 private:
 

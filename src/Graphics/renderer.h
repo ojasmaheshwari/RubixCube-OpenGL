@@ -3,7 +3,6 @@
 
 #include "mesh.h"
 #include "shader.h"
-#include "Math/transform.h"
 #include "texture.h"
 #include "camera.h"
 
@@ -13,7 +12,7 @@ public:
     Renderer();
 
     void beginFrame(Camera &camera);
-    void draw(Mesh &mesh, Transform &transform, std::vector<Texture> &textures);
+    void draw(Mesh &mesh, const glm::mat4 &model, std::vector<Texture> &textures);
     void init();
 
 private:

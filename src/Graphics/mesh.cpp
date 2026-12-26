@@ -77,3 +77,8 @@ void Mesh::setAttribute(
 
     numComponents += size;
 }
+
+bool Mesh::isEmptyOrInvalid() const
+{
+    return VAO == 0 || VBO == 0 || numComponents == 0 || vertices.empty();
+}

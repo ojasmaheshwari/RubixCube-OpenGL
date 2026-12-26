@@ -29,6 +29,8 @@ public:
         void* pointer
     );
 
+    bool isEmptyOrInvalid() const;
+
 private:
     unsigned int VAO = 0;
     unsigned int VBO = 0;

@@ -23,6 +23,7 @@ add_executable(${PROJECT_NAME}
 	src/Entities/entity.h src/Entities/entity.cpp
 	src/Entities/cube.h src/Entities/cube.cpp
 	src/Graphics/renderer.h src/Graphics/renderer.cpp
+	src/Entities/rubixcube.h src/Entities/rubixcube.cpp
 )
 
 target_include_directories(${PROJECT_NAME} PRIVATE Dependencies Dependencies/glad/include src)
